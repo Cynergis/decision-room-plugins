@@ -1,0 +1,15 @@
+{
+  "name": "decision-room-plugins",
+  "owner": { "name": "Cynergis", "url": "https://cynergis.ai" },
+  "metadata": { "description": "Claude plugins for Decision Room by Cynergis" },
+  "plugins": [
+    {
+      "name": "decision-room",
+      "source": "./plugins/decision-room",
+      "description": "Run team decisions from Claude: frame, blind scoring, sharpen disagreements, guardrails and an approved decision report, live with the Decision Room portal. Needs a Decision Room account.",
+      "author": { "name": "Cynergis" },
+      "category": "productivity",
+      "keywords": ["decision", "prioritization", "consensus", "governance"]
+    }
+  ]
+}

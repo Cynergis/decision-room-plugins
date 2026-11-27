@@ -1,0 +1,7 @@
+{
+  "name": "decision-room",
+  "version": "0.3.0",
+  "description": "Make team decisions from Claude: frame, blind scoring, sharpen disagreements, guardrails, and an approved decision report, synced live with the Decision Room portal.",
+  "author": { "name": "Cynergis" },
+  "keywords": ["decision", "prioritization", "consensus", "governance"]
+}
